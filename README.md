@@ -11,6 +11,7 @@ Learning materials are organized in the [`modules/`](./modules/) directory. Prog
 | 01 | [Operating Systems & Linux Basics](./modules/01-linux-basics/) | ![In progress](https://img.shields.io/badge/In%20progress-orange) |
 | 02 | [Version Control with Git](./modules/02-git/) | Planned |
 | 03 | [Build Tools & Package Managers](./modules/03-build-tools/) | Planned |
+| 03.5 | [Bonus: Databases](./modules/03.5-bonus-databases/) | Planned |
 | 04 | [Cloud & IaaS – DigitalOcean](./modules/04-cloud-iaas/) | Planned |
 | 05 | [Artifact Repository Manager – Nexus](./modules/05-nexus/) | Planned |
 | 06 | [Containers with Docker](./modules/06-docker/) | Planned |
