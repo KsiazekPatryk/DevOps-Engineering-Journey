@@ -2,7 +2,7 @@
 
 ## Goal
 
-What do you want to practice or understand?
+
 
 ## Prerequisites
 
@@ -14,7 +14,7 @@ What do you want to practice or understand?
 
 ## Result
 
-What was the outcome?
+
 
 ## Takeaways
 
